@@ -1,0 +1,154 @@
+/* === Reset & Global Styles === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* === App Container === */
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+/* === Header Styling === */
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+/* === Logo & Animation === */
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+  margin-bottom: 20px;
+  animation: App-logo-spin infinite 20s linear;
+}
+
+@keyframes App-logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* === Links === */
+.App-link {
+  color: #61dafb;
+  text-decoration: none;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  transition: text-decoration 0.3s ease;
+}
+
+.App-link:hover {
+  text-decoration: underline;
+}
+
+/* === Buttons === */
+/* Common button styles for .App-button and generic button */
+button, .App-button {
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.App-button {
+  background-color: #61dafb;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+.App-button:hover {
+  background-color: #4fa3ff;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* === Input Fields === */
+input {
+  padding: 10px;
+  margin: 8px;
+  width: 220px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* === Threat Logs Section === */
+.threat-logs {
+  margin: 40px 0;
+}
+
+.threats-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.threat-card {
+  background-color: #333;
+  color: #f9f9f9;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 320px;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* === New Threat Form Section === */
+.new-threat-form {
+  background: #fff;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* === System Metrics Section === */
+.system-metrics {
+  margin: 20px 0;
+}
+
+/* === Responsive Adjustments === */
+@media (max-width: 600px) {
+  .App-header {
+    padding: 20px 10px;
+  }
+
+  input {
+    width: 80%;
+  }
+  
+  .new-threat-form {
+    padding: 15px;
+  }
+}
